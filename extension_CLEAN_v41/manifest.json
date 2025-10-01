@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "ReminderBuddy v4.1 FRESH",
+  "version": "4.1.0",
+  "description": "Versión completamente limpia sin errores",
+  "action": {
+    "default_title": "ReminderBuddy CLEAN",
+    "default_popup": "popup/popup.html"
+  },
+  "permissions": [
+    "alarms",
+    "notifications", 
+    "storage",
+    "windows"
+  ],
+  "background": {
+    "service_worker": "background/background.js"
+  },
+  "options_page": "options/options.html"
+}
